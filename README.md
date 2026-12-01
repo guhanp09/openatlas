@@ -2,6 +2,8 @@
 
 **Find a source in your language, with a lighter first look.**
 
+Original project work ran from February to June 2026. Public activity for the GitHub edition is recorded on 11 November 2026. The browser prototype, retrieval benchmark and payload measurements below describe the published edition.
+
 OpenAtlas is a working browser prototype for English, Bengali and Telugu information discovery.
 It combines explicit language choice, source-linked passages, a data-saver view and an evaluation that
 checks each language before recommending a pilot. It is an independent project, with no Google affiliation.
