@@ -93,5 +93,3 @@ terms; see [NOTICE](NOTICE). Project code is MIT licensed. No raw corpus is repu
 This is same-language lexical retrieval in a bounded collection. Translation, transliteration,
 code-switching, answer extraction, relevance beyond the known label, live search freshness and
 production-scale deployment are untested. No user interviews, field trials or growth metrics are claimed.
-
-Initial implementation: November 2026.

@@ -1,5 +1,4 @@
 {
-  "implementation_date": "2026-11-11",
   "checks": [
     {
       "command": "python -m ruff check openatlas tests",
