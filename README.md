@@ -2,13 +2,13 @@
 
 Find a relevant source in your chosen language and inspect the passage before opening it. The browser prototype supports English, Bengali and Telugu.
 
-**[Compare the search rankings](https://guhanp09.github.io/project-portfolio/openatlas/)** · [Search evaluation](reports/decision.md) · [Run the prototype](#run-the-product)
+**[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/openatlas/#tutorial)** · [Search evaluation](reports/decision.md) · [Run the prototype](#run-the-product)
 
-[![OpenAtlas walkthrough comparing top-five recall for Telugu on held-out queries](https://guhanp09.github.io/project-portfolio/assets/previews/openatlas.png)](https://guhanp09.github.io/project-portfolio/openatlas/)
+[![OpenAtlas tutorial highlights top-five recall for Telugu](https://guhanp09.github.io/project-portfolio/assets/previews/openatlas.png?v=guide)](https://guhanp09.github.io/project-portfolio/openatlas/#tutorial)
 
-## Start with this decision
+## What you’ll try
 
-Start with Telugu in the walkthrough. Compare word-only and combined ranking across languages to see why a gain in the overall average still calls for a focused reader pilot.
+Switch languages, compare the ranking methods, then check how many queries back the result. The tutorial shows why a reader pilot would start with Telugu and where compact previews help.
 
 <details>
 <summary>Project chronology</summary>
