@@ -1,14 +1,21 @@
 # OpenAtlas — Multilingual Search & Launch Evaluation
 
-**Find a source in your language, with a lighter first look.**
+Find a relevant source in your chosen language and inspect the passage before opening it. The browser prototype supports English, Bengali and Telugu.
+
+**[Compare the search rankings](https://guhanp09.github.io/project-portfolio/openatlas/)** · [Search evaluation](reports/decision.md) · [Run the prototype](#run-the-product)
+
+[![OpenAtlas walkthrough comparing top-five recall for Telugu on held-out queries](https://guhanp09.github.io/project-portfolio/assets/previews/openatlas.png)](https://guhanp09.github.io/project-portfolio/openatlas/)
+
+## Start with this decision
+
+Start with Telugu in the walkthrough. Compare word-only and combined ranking across languages to see why a gain in the overall average still calls for a focused reader pilot.
+
+<details>
+<summary>Project chronology</summary>
 
 Original project work ran from February to June 2026. Public activity for the GitHub edition is recorded on 11 November 2026. The browser prototype, retrieval benchmark and payload measurements below describe the published edition.
 
-OpenAtlas is a working browser prototype for English, Bengali and Telugu information discovery.
-It combines explicit language choice, source-linked passages, a data-saver view and an evaluation that
-checks each language before recommending a pilot. It is an independent project, with no Google affiliation.
-
-![OpenAtlas search prototype](reports/desktop.png)
+</details>
 
 ## The product decision
 
